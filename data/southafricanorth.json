@@ -1,8 +1,8 @@
 {
   "region": "southafricanorth",
   "regionDisplayName": "South Africa North",
-  "lastUpdated": "2026-11-01T04:12:38Z",
-  "skuCount": 1080,
+  "lastUpdated": "2026-12-01T14:05:58Z",
+  "skuCount": 1150,
   "skus": [
     {
       "name": "Standard_D2ads_v7",
@@ -22,6 +22,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -44,6 +45,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -66,6 +68,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -88,6 +91,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -110,6 +114,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -132,6 +137,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -154,6 +160,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -176,6 +183,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -198,6 +206,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -220,6 +229,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -242,6 +252,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -264,6 +275,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -286,6 +298,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -308,6 +321,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -330,6 +344,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -352,6 +367,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -374,6 +390,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -396,6 +413,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -418,6 +436,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -440,6 +459,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -462,6 +482,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -484,6 +505,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -506,6 +528,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -528,6 +551,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -550,6 +574,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -572,6 +597,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -594,6 +620,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -616,6 +643,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -638,6 +666,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -660,6 +689,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -682,6 +712,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -704,6 +735,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -726,6 +758,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -748,6 +781,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -770,6 +804,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -792,6 +827,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -814,6 +850,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -836,6 +873,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -858,6 +896,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -880,6 +919,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -1125,6 +1165,226 @@
       "restrictions": []
     },
     {
+      "name": "Standard_D2ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D2ds_v7",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 8.0,
+      "maxDataDisks": 10,
+      "maxNICs": 3,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D4ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D4ds_v7",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 12,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D8ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D8ds_v7",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 26,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D16ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D16ds_v7",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D32ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D32ds_v7",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D48ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D48ds_v7",
+      "vCPUs": 48,
+      "gpuCount": 0,
+      "memoryGB": 192.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D64ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D64ds_v7",
+      "vCPUs": 64,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D96ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D96ds_v7",
+      "vCPUs": 96,
+      "gpuCount": 0,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D128ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D128ds_v7",
+      "vCPUs": 128,
+      "gpuCount": 0,
+      "memoryGB": 512.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D192ds_v7",
+      "family": "StandardDdsv7Family",
+      "tier": "Standard",
+      "size": "D192ds_v7",
+      "vCPUs": 192,
+      "gpuCount": 0,
+      "memoryGB": 768.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
       "name": "Standard_D2lds_v6",
       "family": "StandardDldsv6Family",
       "tier": "Standard",
@@ -1341,6 +1601,226 @@
       "restrictions": []
     },
     {
+      "name": "Standard_D2lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D2lds_v7",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 4.0,
+      "maxDataDisks": 10,
+      "maxNICs": 3,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D4lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D4lds_v7",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 8.0,
+      "maxDataDisks": 12,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D8lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D8lds_v7",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 26,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D16lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D16lds_v7",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D32lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D32lds_v7",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D48lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D48lds_v7",
+      "vCPUs": 48,
+      "gpuCount": 0,
+      "memoryGB": 96.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D64lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D64lds_v7",
+      "vCPUs": 64,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D96lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D96lds_v7",
+      "vCPUs": 96,
+      "gpuCount": 0,
+      "memoryGB": 192.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D128lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D128lds_v7",
+      "vCPUs": 128,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D192lds_v7",
+      "family": "StandardDldsv7Family",
+      "tier": "Standard",
+      "size": "D192lds_v7",
+      "vCPUs": 192,
+      "gpuCount": 0,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
       "name": "Standard_D2ls_v6",
       "family": "StandardDlsv6Family",
       "tier": "Standard",
@@ -1553,6 +2033,226 @@
         "1",
         "2",
         "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D2ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D2ls_v7",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 4.0,
+      "maxDataDisks": 10,
+      "maxNICs": 3,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D4ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D4ls_v7",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 8.0,
+      "maxDataDisks": 12,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D8ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D8ls_v7",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 26,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D16ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D16ls_v7",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D32ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D32ls_v7",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D48ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D48ls_v7",
+      "vCPUs": 48,
+      "gpuCount": 0,
+      "memoryGB": 96.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D64ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D64ls_v7",
+      "vCPUs": 64,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D96ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D96ls_v7",
+      "vCPUs": 96,
+      "gpuCount": 0,
+      "memoryGB": 192.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D128ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D128ls_v7",
+      "vCPUs": 128,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D192ls_v7",
+      "family": "StandardDlsv7Family",
+      "tier": "Standard",
+      "size": "D192ls_v7",
+      "vCPUs": 192,
+      "gpuCount": 0,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
       ],
       "restrictions": []
     },
@@ -3537,6 +4237,226 @@
       "restrictions": []
     },
     {
+      "name": "Standard_D2s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D2s_v7",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 8.0,
+      "maxDataDisks": 10,
+      "maxNICs": 3,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D4s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D4s_v7",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 12,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D8s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D8s_v7",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 26,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D16s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D16s_v7",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D32s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D32s_v7",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D48s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D48s_v7",
+      "vCPUs": 48,
+      "gpuCount": 0,
+      "memoryGB": 192.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D64s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D64s_v7",
+      "vCPUs": 64,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D96s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D96s_v7",
+      "vCPUs": 96,
+      "gpuCount": 0,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D128s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D128s_v7",
+      "vCPUs": 128,
+      "gpuCount": 0,
+      "memoryGB": 512.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_D192s_v7",
+      "family": "StandardDsv7Family",
+      "tier": "Standard",
+      "size": "D192s_v7",
+      "vCPUs": 192,
+      "gpuCount": 0,
+      "memoryGB": 768.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
       "name": "Standard_E2ads_v7",
       "family": "StandardEadsv7Family",
       "tier": "Standard",
@@ -3554,6 +4474,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3576,6 +4497,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3598,6 +4520,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3620,6 +4543,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3642,6 +4566,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3664,6 +4589,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3686,6 +4612,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3708,6 +4635,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3730,6 +4658,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3752,6 +4681,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3774,6 +4704,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3796,6 +4727,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3818,6 +4750,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3840,6 +4773,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3862,6 +4796,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3884,6 +4819,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3906,6 +4842,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3928,6 +4865,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3950,6 +4888,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3972,6 +4911,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -3994,6 +4934,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4016,7 +4957,30 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E160ads_v7",
+      "family": "StandardEadsv7Family",
+      "tier": "Standard",
+      "size": "E160ads_v7",
+      "vCPUs": 160,
+      "gpuCount": 0,
+      "memoryGB": 1280.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
       ],
       "restrictions": []
     },
@@ -4038,6 +5002,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4060,6 +5025,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4082,6 +5048,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4104,6 +5071,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4126,6 +5094,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4148,6 +5117,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4170,6 +5140,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4192,6 +5163,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4214,6 +5186,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4236,6 +5209,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4258,6 +5232,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4280,6 +5255,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4302,6 +5278,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4324,6 +5301,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4346,6 +5324,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4368,6 +5347,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4390,6 +5370,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4412,6 +5393,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4434,6 +5416,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4456,6 +5439,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4478,6 +5462,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -4500,7 +5485,414 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E160as_v7",
+      "family": "StandardEasv7Family",
+      "tier": "Standard",
+      "size": "E160as_v7",
+      "vCPUs": 160,
+      "gpuCount": 0,
+      "memoryGB": 1280.0,
+      "maxDataDisks": 64,
+      "maxNICs": 15,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E2bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E2bds_v6",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 8,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E4bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E4bds_v6",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 12,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E8bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E8bds_v6",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 24,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E16bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E16bds_v6",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E32bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E32bds_v6",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E48bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E48bds_v6",
+      "vCPUs": 48,
+      "gpuCount": 0,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E64bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E64bds_v6",
+      "vCPUs": 64,
+      "gpuCount": 0,
+      "memoryGB": 512.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E96bds_v6",
+      "family": "StandardEbdsv6Family",
+      "tier": "Standard",
+      "size": "E96bds_v6",
+      "vCPUs": 96,
+      "gpuCount": 0,
+      "memoryGB": 768.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E2bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E2bs_v6",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 8,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E4bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E4bs_v6",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 12,
+      "maxNICs": 2,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E8bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E8bs_v6",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 24,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E16bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E16bs_v6",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E32bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E32bs_v6",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E48bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E48bs_v6",
+      "vCPUs": 48,
+      "gpuCount": 0,
+      "memoryGB": 384.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E64bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E64bs_v6",
+      "vCPUs": 64,
+      "gpuCount": 0,
+      "memoryGB": 512.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E96bs_v6",
+      "family": "StandardEbsv6Family",
+      "tier": "Standard",
+      "size": "E96bs_v6",
+      "vCPUs": 96,
+      "gpuCount": 0,
+      "memoryGB": 768.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1",
+        "2",
+        "3"
       ],
       "restrictions": []
     },
@@ -5077,6 +6469,138 @@
         "1",
         "2",
         "3"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E2ds_v7",
+      "family": "StandardEdsv7Family",
+      "tier": "Standard",
+      "size": "E2ds_v7",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 10,
+      "maxNICs": 3,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E4ds_v7",
+      "family": "StandardEdsv7Family",
+      "tier": "Standard",
+      "size": "E4ds_v7",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 12,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E8ds_v7",
+      "family": "StandardEdsv7Family",
+      "tier": "Standard",
+      "size": "E8ds_v7",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 26,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E16ds_v7",
+      "family": "StandardEdsv7Family",
+      "tier": "Standard",
+      "size": "E16ds_v7",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E20ds_v7",
+      "family": "StandardEdsv7Family",
+      "tier": "Standard",
+      "size": "E20ds_v7",
+      "vCPUs": 20,
+      "gpuCount": 0,
+      "memoryGB": 160.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E32ds_v7",
+      "family": "StandardEdsv7Family",
+      "tier": "Standard",
+      "size": "E32ds_v7",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": true,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
       ],
       "restrictions": []
     },
@@ -6527,6 +8051,138 @@
       "restrictions": []
     },
     {
+      "name": "Standard_E2s_v7",
+      "family": "StandardEsv7Family",
+      "tier": "Standard",
+      "size": "E2s_v7",
+      "vCPUs": 2,
+      "gpuCount": 0,
+      "memoryGB": 16.0,
+      "maxDataDisks": 10,
+      "maxNICs": 3,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E4s_v7",
+      "family": "StandardEsv7Family",
+      "tier": "Standard",
+      "size": "E4s_v7",
+      "vCPUs": 4,
+      "gpuCount": 0,
+      "memoryGB": 32.0,
+      "maxDataDisks": 12,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E8s_v7",
+      "family": "StandardEsv7Family",
+      "tier": "Standard",
+      "size": "E8s_v7",
+      "vCPUs": 8,
+      "gpuCount": 0,
+      "memoryGB": 64.0,
+      "maxDataDisks": 26,
+      "maxNICs": 4,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E16s_v7",
+      "family": "StandardEsv7Family",
+      "tier": "Standard",
+      "size": "E16s_v7",
+      "vCPUs": 16,
+      "gpuCount": 0,
+      "memoryGB": 128.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E20s_v7",
+      "family": "StandardEsv7Family",
+      "tier": "Standard",
+      "size": "E20s_v7",
+      "vCPUs": 20,
+      "gpuCount": 0,
+      "memoryGB": 160.0,
+      "maxDataDisks": 48,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
+      "name": "Standard_E32s_v7",
+      "family": "StandardEsv7Family",
+      "tier": "Standard",
+      "size": "E32s_v7",
+      "vCPUs": 32,
+      "gpuCount": 0,
+      "memoryGB": 256.0,
+      "maxDataDisks": 64,
+      "maxNICs": 8,
+      "cpuArchitecture": "x64",
+      "hyperVGenerations": "V2",
+      "acceleratedNetworking": true,
+      "premiumIO": true,
+      "ephemeralOSDisk": false,
+      "encryptionAtHost": true,
+      "spotEligible": true,
+      "zones": [
+        "1"
+      ],
+      "restrictions": []
+    },
+    {
       "name": "Standard_FX2mds_v2",
       "family": "StandardFXmdsv2Family",
       "tier": "Standard",
@@ -7792,6 +9448,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7814,6 +9471,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7836,6 +9494,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7858,6 +9517,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7880,6 +9540,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7902,6 +9563,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7924,6 +9586,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7946,6 +9609,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7968,6 +9632,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -7990,6 +9655,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8012,6 +9678,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8034,6 +9701,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8056,6 +9724,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8078,6 +9747,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8100,6 +9770,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8122,6 +9793,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8144,6 +9816,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8166,6 +9839,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8251,7 +9925,7 @@
       "gpuCount": 0,
       "memoryGB": 32.0,
       "maxDataDisks": 32,
-      "maxNICs": 4,
+      "maxNICs": 8,
       "cpuArchitecture": "x64",
       "hyperVGenerations": "V2",
       "acceleratedNetworking": true,
@@ -8356,6 +10030,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8378,6 +10053,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8400,6 +10076,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8422,6 +10099,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8444,6 +10122,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8466,6 +10145,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8488,6 +10168,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8510,6 +10191,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8532,6 +10214,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8554,6 +10237,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8576,6 +10260,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8598,6 +10283,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8620,6 +10306,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8642,6 +10329,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8664,6 +10352,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8686,6 +10375,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8708,6 +10398,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8730,6 +10421,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8752,6 +10444,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8774,6 +10467,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8796,6 +10490,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8818,6 +10513,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8840,6 +10536,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8862,6 +10559,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8884,6 +10582,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8906,6 +10605,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8928,6 +10628,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8950,6 +10651,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -8972,6 +10674,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9057,7 +10760,7 @@
       "gpuCount": 0,
       "memoryGB": 128.0,
       "maxDataDisks": 32,
-      "maxNICs": 4,
+      "maxNICs": 8,
       "cpuArchitecture": "x64",
       "hyperVGenerations": "V2",
       "acceleratedNetworking": true,
@@ -9162,6 +10865,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9184,6 +10888,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9206,6 +10911,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9228,6 +10934,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9250,6 +10957,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9272,6 +10980,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9294,6 +11003,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9316,6 +11026,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9338,6 +11049,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9360,6 +11072,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9382,6 +11095,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9404,6 +11118,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9426,6 +11141,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9448,6 +11164,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9470,6 +11187,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9492,6 +11210,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9514,6 +11233,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9536,6 +11256,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9558,6 +11279,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9580,6 +11302,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9665,7 +11388,7 @@
       "gpuCount": 0,
       "memoryGB": 64.0,
       "maxDataDisks": 32,
-      "maxNICs": 4,
+      "maxNICs": 8,
       "cpuArchitecture": "x64",
       "hyperVGenerations": "V2",
       "acceleratedNetworking": true,
@@ -9770,6 +11493,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9792,6 +11516,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9814,6 +11539,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9836,6 +11562,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9858,6 +11585,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9880,6 +11608,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9902,6 +11631,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9924,6 +11654,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []
@@ -9946,6 +11677,7 @@
       "encryptionAtHost": true,
       "spotEligible": true,
       "zones": [
+        "1",
         "2"
       ],
       "restrictions": []

@@ -1,9 +1,25 @@
 {
   "region": "koreasouth",
   "regionDisplayName": "Korea South",
-  "lastUpdated": "2026-11-01T05:44:27Z",
-  "diskCount": 40,
+  "lastUpdated": "2026-12-01T15:34:28Z",
+  "diskCount": 41,
   "disks": [
+    {
+      "name": "PremiumV2_LRS",
+      "size": "P",
+      "tier": "Premium",
+      "tierLabel": "Premium SSD v2",
+      "variableSize": true,
+      "maxSizeGiB": 65536,
+      "minSizeGiB": 1,
+      "maxIOPS": 80000,
+      "maxThroughputMBps": 2000.0,
+      "maxShares": 15,
+      "burstIOPS": 0,
+      "burstThroughputMBps": 0.0,
+      "zones": [],
+      "restrictions": []
+    },
     {
       "name": "Premium_LRS",
       "size": "P1",

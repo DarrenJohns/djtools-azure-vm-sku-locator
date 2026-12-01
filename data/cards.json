@@ -1,25 +1,25 @@
 {
   "version": "1.0",
-  "generated": "2026-11-01T06:03:25Z",
+  "generated": "2026-12-01T15:55:20Z",
   "regions": [
     {
       "id": "australiaeast",
       "short": "AU-EAST",
       "display": "Australia East",
-      "cardCount": 1229
+      "cardCount": 1305
     },
     {
       "id": "newzealandnorth",
       "short": "NZ-NORTH",
       "display": "New Zealand North",
-      "cardCount": 1085
+      "cardCount": 1103
     }
   ],
   "rarityCounts": {
-    "rare": 601,
-    "common": 271,
-    "uncommon": 1026,
-    "epic": 314,
+    "rare": 627,
+    "common": 283,
+    "uncommon": 1064,
+    "epic": 332,
     "legendary": 102
   },
   "cards": [
@@ -4316,6 +4316,376 @@
       }
     },
     {
+      "id": "australiaeast::Standard_D1pds_v7",
+      "sku": "Standard_D1pds_v7",
+      "displayName": "D1pds v7",
+      "nickname": "Steady Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 1,
+        "memoryGB": 4.0,
+        "maxDataDisks": 4,
+        "nics": 2,
+        "pricePerHourUSD": 0.106,
+        "powerScore": 4
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D2pds_v7",
+      "sku": "Standard_D2pds_v7",
+      "displayName": "D2pds v7",
+      "nickname": "Worker Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 8.0,
+        "maxDataDisks": 8,
+        "nics": 3,
+        "pricePerHourUSD": 0.212,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D4pds_v7",
+      "sku": "Standard_D4pds_v7",
+      "displayName": "D4pds v7",
+      "nickname": "Pocket Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 16.0,
+        "maxDataDisks": 12,
+        "nics": 4,
+        "pricePerHourUSD": 0.424,
+        "powerScore": 10
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D8pds_v7",
+      "sku": "Standard_D8pds_v7",
+      "displayName": "D8pds v7",
+      "nickname": "Daily Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 32.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.849,
+        "powerScore": 13
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D16pds_v7",
+      "sku": "Standard_D16pds_v7",
+      "displayName": "D16pds v7",
+      "nickname": "Field Builder",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 64.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.698,
+        "powerScore": 19
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D32pds_v7",
+      "sku": "Standard_D32pds_v7",
+      "displayName": "D32pds v7",
+      "nickname": "Daily Builder",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 128.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 3.396,
+        "powerScore": 25
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D48pds_v7",
+      "sku": "Standard_D48pds_v7",
+      "displayName": "D48pds v7",
+      "nickname": "Field Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 192.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 5.093,
+        "powerScore": 28
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D64pds_v7",
+      "sku": "Standard_D64pds_v7",
+      "displayName": "D64pds v7",
+      "nickname": "Daily Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 6.791,
+        "powerScore": 31
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D96pds_v7",
+      "sku": "Standard_D96pds_v7",
+      "displayName": "D96pds v7",
+      "nickname": "Daily Crusher",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 10.187,
+        "powerScore": 35
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D128pds_v7",
+      "sku": "Standard_D128pds_v7",
+      "displayName": "D128pds v7",
+      "nickname": "Worker Warlord",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpdsv7Family",
+      "familyDisplay": "Dpdsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 128,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 13.582,
+        "powerScore": 39
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
       "id": "australiaeast::Standard_D2plds_v6",
       "sku": "Standard_D2plds_v6",
       "displayName": "D2plds v6",
@@ -4594,6 +4964,376 @@
         "nics": 8,
         "pricePerHourUSD": 4.675,
         "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D1plds_v7",
+      "sku": "Standard_D1plds_v7",
+      "displayName": "D1plds v7",
+      "nickname": "Pocket Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 1,
+        "memoryGB": 2.0,
+        "maxDataDisks": 4,
+        "nics": 2,
+        "pricePerHourUSD": 0.0902,
+        "powerScore": 3
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D2plds_v7",
+      "sku": "Standard_D2plds_v7",
+      "displayName": "D2plds v7",
+      "nickname": "Field Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 4.0,
+        "maxDataDisks": 8,
+        "nics": 3,
+        "pricePerHourUSD": 0.18,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D4plds_v7",
+      "sku": "Standard_D4plds_v7",
+      "displayName": "D4plds v7",
+      "nickname": "Worker Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 8.0,
+        "maxDataDisks": 12,
+        "nics": 4,
+        "pricePerHourUSD": 0.361,
+        "powerScore": 10
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D8plds_v7",
+      "sku": "Standard_D8plds_v7",
+      "displayName": "D8plds v7",
+      "nickname": "Steady Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 16.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.721,
+        "powerScore": 13
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D16plds_v7",
+      "sku": "Standard_D16plds_v7",
+      "displayName": "D16plds v7",
+      "nickname": "Daily Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 32.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.443,
+        "powerScore": 19
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D32plds_v7",
+      "sku": "Standard_D32plds_v7",
+      "displayName": "D32plds v7",
+      "nickname": "Steady Builder",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 64.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 2.885,
+        "powerScore": 23
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D48plds_v7",
+      "sku": "Standard_D48plds_v7",
+      "displayName": "D48plds v7",
+      "nickname": "Daily Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 96.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 4.328,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D64plds_v7",
+      "sku": "Standard_D64plds_v7",
+      "displayName": "D64plds v7",
+      "nickname": "Steady Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 128.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 5.77,
+        "powerScore": 29
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D96plds_v7",
+      "sku": "Standard_D96plds_v7",
+      "displayName": "D96plds v7",
+      "nickname": "Steady Titan",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 192.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 8.655,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D128plds_v7",
+      "sku": "Standard_D128plds_v7",
+      "displayName": "D128plds v7",
+      "nickname": "Field Warlord",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpldsv7Family",
+      "familyDisplay": "Dpldsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 128,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 11.541,
+        "powerScore": 37
       },
       "tags": {
         "gpu": null,
@@ -4908,6 +5648,376 @@
       }
     },
     {
+      "id": "australiaeast::Standard_D1pls_v7",
+      "sku": "Standard_D1pls_v7",
+      "displayName": "D1pls v7",
+      "nickname": "Pocket Cub",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 1,
+        "memoryGB": 2.0,
+        "maxDataDisks": 4,
+        "nics": 2,
+        "pricePerHourUSD": 0.0628,
+        "powerScore": 3
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D2pls_v7",
+      "sku": "Standard_D2pls_v7",
+      "displayName": "D2pls v7",
+      "nickname": "Field Cub",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 4.0,
+        "maxDataDisks": 8,
+        "nics": 3,
+        "pricePerHourUSD": 0.126,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D4pls_v7",
+      "sku": "Standard_D4pls_v7",
+      "displayName": "D4pls v7",
+      "nickname": "Worker Cub",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 8.0,
+        "maxDataDisks": 12,
+        "nics": 4,
+        "pricePerHourUSD": 0.251,
+        "powerScore": 10
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D8pls_v7",
+      "sku": "Standard_D8pls_v7",
+      "displayName": "D8pls v7",
+      "nickname": "Steady Builder",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 16.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.503,
+        "powerScore": 13
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D16pls_v7",
+      "sku": "Standard_D16pls_v7",
+      "displayName": "D16pls v7",
+      "nickname": "Daily Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 32.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.005,
+        "powerScore": 19
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D32pls_v7",
+      "sku": "Standard_D32pls_v7",
+      "displayName": "D32pls v7",
+      "nickname": "Steady Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 64.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 2.01,
+        "powerScore": 23
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D48pls_v7",
+      "sku": "Standard_D48pls_v7",
+      "displayName": "D48pls v7",
+      "nickname": "Daily Champion",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 96.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 3.015,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D64pls_v7",
+      "sku": "Standard_D64pls_v7",
+      "displayName": "D64pls v7",
+      "nickname": "Steady Champion",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 128.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 4.02,
+        "powerScore": 29
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D96pls_v7",
+      "sku": "Standard_D96pls_v7",
+      "displayName": "D96pls v7",
+      "nickname": "Steady Warlord",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 192.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 6.03,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D128pls_v7",
+      "sku": "Standard_D128pls_v7",
+      "displayName": "D128pls v7",
+      "nickname": "Field Behemoth",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDplsv7Family",
+      "familyDisplay": "Dplsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 128,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 8.04,
+        "powerScore": 37
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
       "id": "australiaeast::Standard_D2ps_v6",
       "sku": "Standard_D2ps_v6",
       "displayName": "D2ps v6",
@@ -5186,6 +6296,376 @@
         "nics": 8,
         "pricePerHourUSD": 4.195,
         "powerScore": 35
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D1ps_v7",
+      "sku": "Standard_D1ps_v7",
+      "displayName": "D1ps v7",
+      "nickname": "Steady Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 1,
+        "memoryGB": 4.0,
+        "maxDataDisks": 4,
+        "nics": 2,
+        "pricePerHourUSD": 0.0709,
+        "powerScore": 4
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D2ps_v7",
+      "sku": "Standard_D2ps_v7",
+      "displayName": "D2ps v7",
+      "nickname": "Worker Whelp",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 8.0,
+        "maxDataDisks": 8,
+        "nics": 3,
+        "pricePerHourUSD": 0.142,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D4ps_v7",
+      "sku": "Standard_D4ps_v7",
+      "displayName": "D4ps v7",
+      "nickname": "Pocket Cub",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "common",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 16.0,
+        "maxDataDisks": 12,
+        "nics": 4,
+        "pricePerHourUSD": 0.284,
+        "powerScore": 10
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D8ps_v7",
+      "sku": "Standard_D8ps_v7",
+      "displayName": "D8ps v7",
+      "nickname": "Daily Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 32.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.567,
+        "powerScore": 13
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D16ps_v7",
+      "sku": "Standard_D16ps_v7",
+      "displayName": "D16ps v7",
+      "nickname": "Field Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 64.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.135,
+        "powerScore": 19
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D32ps_v7",
+      "sku": "Standard_D32ps_v7",
+      "displayName": "D32ps v7",
+      "nickname": "Daily Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 128.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 2.27,
+        "powerScore": 25
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D48ps_v7",
+      "sku": "Standard_D48ps_v7",
+      "displayName": "D48ps v7",
+      "nickname": "Field Champion",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 192.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 3.405,
+        "powerScore": 28
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D64ps_v7",
+      "sku": "Standard_D64ps_v7",
+      "displayName": "D64ps v7",
+      "nickname": "Daily Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 4.54,
+        "powerScore": 31
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D96ps_v7",
+      "sku": "Standard_D96ps_v7",
+      "displayName": "D96ps v7",
+      "nickname": "Daily Titan",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 6.81,
+        "powerScore": 35
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_D128ps_v7",
+      "sku": "Standard_D128ps_v7",
+      "displayName": "D128ps v7",
+      "nickname": "Worker Warlord",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardDpsv7Family",
+      "familyDisplay": "Dpsv7",
+      "familyType": "General Purpose",
+      "familyColor": "#0f6cbd",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 128,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 9.08,
+        "powerScore": 39
       },
       "tags": {
         "gpu": null,
@@ -7202,6 +8682,598 @@
       }
     },
     {
+      "id": "australiaeast::Standard_E2bds_v6",
+      "sku": "Standard_E2bds_v6",
+      "displayName": "E2bds v6",
+      "nickname": "Cache Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 16.0,
+        "maxDataDisks": 8,
+        "nics": 2,
+        "pricePerHourUSD": 0.239,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E4bds_v6",
+      "sku": "Standard_E4bds_v6",
+      "displayName": "E4bds v6",
+      "nickname": "Heap Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 32.0,
+        "maxDataDisks": 12,
+        "nics": 2,
+        "pricePerHourUSD": 0.477,
+        "powerScore": 9
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E8bds_v6",
+      "sku": "Standard_E8bds_v6",
+      "displayName": "E8bds v6",
+      "nickname": "RAM Squire",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 64.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.955,
+        "powerScore": 14
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E16bds_v6",
+      "sku": "Standard_E16bds_v6",
+      "displayName": "E16bds v6",
+      "nickname": "Buffer Worker",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 128.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.909,
+        "powerScore": 21
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E32bds_v6",
+      "sku": "Standard_E32bds_v6",
+      "displayName": "E32bds v6",
+      "nickname": "RAM Vanguard",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 3.819,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E48bds_v6",
+      "sku": "Standard_E48bds_v6",
+      "displayName": "E48bds v6",
+      "nickname": "Buffer Guardian",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 5.728,
+        "powerScore": 30
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E64bds_v6",
+      "sku": "Standard_E64bds_v6",
+      "displayName": "E64bds v6",
+      "nickname": "RAM Guardian",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 7.638,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E96bds_v6",
+      "sku": "Standard_E96bds_v6",
+      "displayName": "E96bds v6",
+      "nickname": "RAM Behemoth",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 768.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 11.457,
+        "powerScore": 39
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E2bs_v6",
+      "sku": "Standard_E2bs_v6",
+      "displayName": "E2bs v6",
+      "nickname": "Cache Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 16.0,
+        "maxDataDisks": 8,
+        "nics": 2,
+        "pricePerHourUSD": 0.212,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E4bs_v6",
+      "sku": "Standard_E4bs_v6",
+      "displayName": "E4bs v6",
+      "nickname": "Heap Squire",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 32.0,
+        "maxDataDisks": 12,
+        "nics": 2,
+        "pricePerHourUSD": 0.424,
+        "powerScore": 9
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E8bs_v6",
+      "sku": "Standard_E8bs_v6",
+      "displayName": "E8bs v6",
+      "nickname": "RAM Squire",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 64.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.847,
+        "powerScore": 14
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E16bs_v6",
+      "sku": "Standard_E16bs_v6",
+      "displayName": "E16bs v6",
+      "nickname": "Buffer Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 128.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.694,
+        "powerScore": 21
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E32bs_v6",
+      "sku": "Standard_E32bs_v6",
+      "displayName": "E32bs v6",
+      "nickname": "RAM Guardian",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 3.388,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E48bs_v6",
+      "sku": "Standard_E48bs_v6",
+      "displayName": "E48bs v6",
+      "nickname": "Buffer Knight",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 5.082,
+        "powerScore": 30
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E64bs_v6",
+      "sku": "Standard_E64bs_v6",
+      "displayName": "E64bs v6",
+      "nickname": "RAM Guardian",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 6.777,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E96bs_v6",
+      "sku": "Standard_E96bs_v6",
+      "displayName": "E96bs v6",
+      "nickname": "RAM Reaver",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 768.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 10.165,
+        "powerScore": 39
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
       "id": "australiaeast::Standard_E2ds_v6",
       "sku": "Standard_E2ds_v6",
       "displayName": "E2ds v6",
@@ -9052,6 +11124,376 @@
       }
     },
     {
+      "id": "australiaeast::Standard_E1pds_v7",
+      "sku": "Standard_E1pds_v7",
+      "displayName": "E1pds v7",
+      "nickname": "Memory Worker",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 1,
+        "memoryGB": 8.0,
+        "maxDataDisks": 4,
+        "nics": 2,
+        "pricePerHourUSD": 0.135,
+        "powerScore": 4
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E2pds_v7",
+      "sku": "Standard_E2pds_v7",
+      "displayName": "E2pds v7",
+      "nickname": "Cache Worker",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 16.0,
+        "maxDataDisks": 8,
+        "nics": 3,
+        "pricePerHourUSD": 0.27,
+        "powerScore": 8
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E4pds_v7",
+      "sku": "Standard_E4pds_v7",
+      "displayName": "E4pds v7",
+      "nickname": "Heap Worker",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 32.0,
+        "maxDataDisks": 12,
+        "nics": 4,
+        "pricePerHourUSD": 0.541,
+        "powerScore": 11
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E8pds_v7",
+      "sku": "Standard_E8pds_v7",
+      "displayName": "E8pds v7",
+      "nickname": "RAM Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 64.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 1.082,
+        "powerScore": 14
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E16pds_v7",
+      "sku": "Standard_E16pds_v7",
+      "displayName": "E16pds v7",
+      "nickname": "Buffer Builder",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 128.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 2.164,
+        "powerScore": 21
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E32pds_v7",
+      "sku": "Standard_E32pds_v7",
+      "displayName": "E32pds v7",
+      "nickname": "RAM Knight",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 4.327,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E48pds_v7",
+      "sku": "Standard_E48pds_v7",
+      "displayName": "E48pds v7",
+      "nickname": "Buffer Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 6.491,
+        "powerScore": 30
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E64pds_v7",
+      "sku": "Standard_E64pds_v7",
+      "displayName": "E64pds v7",
+      "nickname": "RAM Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 8.655,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E96pds_v7",
+      "sku": "Standard_E96pds_v7",
+      "displayName": "E96pds v7",
+      "nickname": "RAM Titan",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 768.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 12.982,
+        "powerScore": 39
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E128pds_v7",
+      "sku": "Standard_E128pds_v7",
+      "displayName": "E128pds v7",
+      "nickname": "Cache Warlord",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpdsv7Family",
+      "familyDisplay": "Epdsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 128,
+        "memoryGB": 1024.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 17.309,
+        "powerScore": 43
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
       "id": "australiaeast::Standard_E2ps_v6",
       "sku": "Standard_E2ps_v6",
       "displayName": "E2ps v6",
@@ -9330,6 +11772,376 @@
         "nics": 8,
         "pricePerHourUSD": 5.52,
         "powerScore": 38
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E1ps_v7",
+      "sku": "Standard_E1ps_v7",
+      "displayName": "E1ps v7",
+      "nickname": "Memory Worker",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 1,
+        "memoryGB": 8.0,
+        "maxDataDisks": 4,
+        "nics": 2,
+        "pricePerHourUSD": 0.0931,
+        "powerScore": 4
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E2ps_v7",
+      "sku": "Standard_E2ps_v7",
+      "displayName": "E2ps v7",
+      "nickname": "Cache Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 16.0,
+        "maxDataDisks": 8,
+        "nics": 3,
+        "pricePerHourUSD": 0.186,
+        "powerScore": 8
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E4ps_v7",
+      "sku": "Standard_E4ps_v7",
+      "displayName": "E4ps v7",
+      "nickname": "Heap Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 32.0,
+        "maxDataDisks": 12,
+        "nics": 4,
+        "pricePerHourUSD": 0.372,
+        "powerScore": 11
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E8ps_v7",
+      "sku": "Standard_E8ps_v7",
+      "displayName": "E8ps v7",
+      "nickname": "RAM Scout",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 64.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.745,
+        "powerScore": 14
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E16ps_v7",
+      "sku": "Standard_E16ps_v7",
+      "displayName": "E16ps v7",
+      "nickname": "Buffer Runner",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 128.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.49,
+        "powerScore": 21
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E32ps_v7",
+      "sku": "Standard_E32ps_v7",
+      "displayName": "E32ps v7",
+      "nickname": "RAM Hunter",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 2.979,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E48ps_v7",
+      "sku": "Standard_E48ps_v7",
+      "displayName": "E48ps v7",
+      "nickname": "Buffer Champion",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 4.469,
+        "powerScore": 30
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E64ps_v7",
+      "sku": "Standard_E64ps_v7",
+      "displayName": "E64ps v7",
+      "nickname": "RAM Champion",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 5.959,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E96ps_v7",
+      "sku": "Standard_E96ps_v7",
+      "displayName": "E96ps v7",
+      "nickname": "RAM Titan",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 768.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 8.938,
+        "powerScore": 39
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "Arm64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Arm64 Native",
+        "description": "Cobalt / Ampere Altra Arm cores — efficient price-perf for cloud-native scale-out."
+      }
+    },
+    {
+      "id": "australiaeast::Standard_E128ps_v7",
+      "sku": "Standard_E128ps_v7",
+      "displayName": "E128ps v7",
+      "nickname": "Cache Behemoth",
+      "region": "australiaeast",
+      "regionShort": "AU-EAST",
+      "regionDisplay": "Australia East",
+      "family": "StandardEpsv7Family",
+      "familyDisplay": "Epsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 128,
+        "memoryGB": 1024.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": 11.917,
+        "powerScore": 43
       },
       "tags": {
         "gpu": null,
@@ -12953,9 +15765,9 @@
         "vcpus": 16,
         "memoryGB": 32.0,
         "maxDataDisks": 32,
-        "nics": 4,
+        "nics": 8,
         "pricePerHourUSD": 1.214,
-        "powerScore": 16
+        "powerScore": 18
       },
       "tags": {
         "gpu": null,
@@ -14285,9 +17097,9 @@
         "vcpus": 16,
         "memoryGB": 128.0,
         "maxDataDisks": 32,
-        "nics": 4,
+        "nics": 8,
         "pricePerHourUSD": 1.797,
-        "powerScore": 18
+        "powerScore": 20
       },
       "tags": {
         "gpu": null,
@@ -15284,9 +18096,9 @@
         "vcpus": 16,
         "memoryGB": 64.0,
         "maxDataDisks": 32,
-        "nics": 4,
+        "nics": 8,
         "pricePerHourUSD": 1.373,
-        "powerScore": 17
+        "powerScore": 19
       },
       "tags": {
         "gpu": null,
@@ -51901,6 +54713,43 @@
       }
     },
     {
+      "id": "newzealandnorth::Standard_E160ads_v7",
+      "sku": "Standard_E160ads_v7",
+      "displayName": "E160ads v7",
+      "nickname": "RAM Reaver",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEadsv7Family",
+      "familyDisplay": "Eadsv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 160,
+        "memoryGB": 1280.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": null,
+        "powerScore": 47
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
       "id": "newzealandnorth::Standard_E2as_v7",
       "sku": "Standard_E2as_v7",
       "displayName": "E2as v7",
@@ -52697,6 +55546,635 @@
         "nics": 15,
         "pricePerHourUSD": null,
         "powerScore": 43
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E160as_v7",
+      "sku": "Standard_E160as_v7",
+      "displayName": "E160as v7",
+      "nickname": "RAM Crusher",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEasv7Family",
+      "familyDisplay": "Easv7",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 160,
+        "memoryGB": 1280.0,
+        "maxDataDisks": 64,
+        "nics": 15,
+        "pricePerHourUSD": null,
+        "powerScore": 47
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E2bds_v6",
+      "sku": "Standard_E2bds_v6",
+      "displayName": "E2bds v6",
+      "nickname": "Cache Runner",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 16.0,
+        "maxDataDisks": 8,
+        "nics": 2,
+        "pricePerHourUSD": 0.251,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E4bds_v6",
+      "sku": "Standard_E4bds_v6",
+      "displayName": "E4bds v6",
+      "nickname": "Heap Runner",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 32.0,
+        "maxDataDisks": 12,
+        "nics": 2,
+        "pricePerHourUSD": 0.501,
+        "powerScore": 9
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E8bds_v6",
+      "sku": "Standard_E8bds_v6",
+      "displayName": "E8bds v6",
+      "nickname": "RAM Squire",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 64.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 1.002,
+        "powerScore": 14
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E16bds_v6",
+      "sku": "Standard_E16bds_v6",
+      "displayName": "E16bds v6",
+      "nickname": "Buffer Worker",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 128.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 2.005,
+        "powerScore": 21
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E32bds_v6",
+      "sku": "Standard_E32bds_v6",
+      "displayName": "E32bds v6",
+      "nickname": "RAM Vanguard",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 4.01,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E48bds_v6",
+      "sku": "Standard_E48bds_v6",
+      "displayName": "E48bds v6",
+      "nickname": "Buffer Guardian",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 6.015,
+        "powerScore": 30
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E64bds_v6",
+      "sku": "Standard_E64bds_v6",
+      "displayName": "E64bds v6",
+      "nickname": "RAM Guardian",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 8.02,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E96bds_v6",
+      "sku": "Standard_E96bds_v6",
+      "displayName": "E96bds v6",
+      "nickname": "RAM Behemoth",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbdsv6Family",
+      "familyDisplay": "Ebdsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 768.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 12.029,
+        "powerScore": 39
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": true,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E2bs_v6",
+      "sku": "Standard_E2bs_v6",
+      "displayName": "E2bs v6",
+      "nickname": "Cache Runner",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 2,
+        "memoryGB": 16.0,
+        "maxDataDisks": 8,
+        "nics": 2,
+        "pricePerHourUSD": 0.222,
+        "powerScore": 7
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E4bs_v6",
+      "sku": "Standard_E4bs_v6",
+      "displayName": "E4bs v6",
+      "nickname": "Heap Squire",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 4,
+        "memoryGB": 32.0,
+        "maxDataDisks": 12,
+        "nics": 2,
+        "pricePerHourUSD": 0.445,
+        "powerScore": 9
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E8bs_v6",
+      "sku": "Standard_E8bs_v6",
+      "displayName": "E8bs v6",
+      "nickname": "RAM Squire",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 8,
+        "memoryGB": 64.0,
+        "maxDataDisks": 24,
+        "nics": 4,
+        "pricePerHourUSD": 0.889,
+        "powerScore": 14
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E16bs_v6",
+      "sku": "Standard_E16bs_v6",
+      "displayName": "E16bs v6",
+      "nickname": "Buffer Scout",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "uncommon",
+      "stats": {
+        "vcpus": 16,
+        "memoryGB": 128.0,
+        "maxDataDisks": 48,
+        "nics": 8,
+        "pricePerHourUSD": 1.779,
+        "powerScore": 21
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E32bs_v6",
+      "sku": "Standard_E32bs_v6",
+      "displayName": "E32bs v6",
+      "nickname": "RAM Guardian",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 32,
+        "memoryGB": 256.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 3.558,
+        "powerScore": 26
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E48bs_v6",
+      "sku": "Standard_E48bs_v6",
+      "displayName": "E48bs v6",
+      "nickname": "Buffer Knight",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 48,
+        "memoryGB": 384.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 5.337,
+        "powerScore": 30
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E64bs_v6",
+      "sku": "Standard_E64bs_v6",
+      "displayName": "E64bs v6",
+      "nickname": "RAM Guardian",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "rare",
+      "stats": {
+        "vcpus": 64,
+        "memoryGB": 512.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 7.115,
+        "powerScore": 33
+      },
+      "tags": {
+        "gpu": null,
+        "acceleratedNetworking": true,
+        "premiumIO": true,
+        "spotEligible": true,
+        "encryptionAtHost": true,
+        "ephemeralOSDisk": false,
+        "cpuArchitecture": "x64",
+        "retiring": false,
+        "retirementDate": null
+      },
+      "ability": {
+        "title": "Memory Heavy",
+        "description": "Higher memory-per-vCPU ratio — built for in-memory caches, relational DBs, and analytics."
+      }
+    },
+    {
+      "id": "newzealandnorth::Standard_E96bs_v6",
+      "sku": "Standard_E96bs_v6",
+      "displayName": "E96bs v6",
+      "nickname": "RAM Reaver",
+      "region": "newzealandnorth",
+      "regionShort": "NZ-NORTH",
+      "regionDisplay": "New Zealand North",
+      "family": "StandardEbsv6Family",
+      "familyDisplay": "Ebsv6",
+      "familyType": "Memory Optimized",
+      "familyColor": "#8764b8",
+      "rarity": "epic",
+      "stats": {
+        "vcpus": 96,
+        "memoryGB": 768.0,
+        "maxDataDisks": 64,
+        "nics": 8,
+        "pricePerHourUSD": 10.673,
+        "powerScore": 39
       },
       "tags": {
         "gpu": null,
@@ -58466,9 +61944,9 @@
         "vcpus": 16,
         "memoryGB": 32.0,
         "maxDataDisks": 32,
-        "nics": 4,
+        "nics": 8,
         "pricePerHourUSD": 1.214,
-        "powerScore": 16
+        "powerScore": 18
       },
       "tags": {
         "gpu": null,
@@ -59688,7 +63166,7 @@
         "memoryGB": 16.0,
         "maxDataDisks": 4,
         "nics": 2,
-        "pricePerHourUSD": 0.0225,
+        "pricePerHourUSD": 0.263,
         "powerScore": 6
       },
       "tags": {
@@ -59725,7 +63203,7 @@
         "memoryGB": 32.0,
         "maxDataDisks": 8,
         "nics": 2,
-        "pricePerHourUSD": 0.0449,
+        "pricePerHourUSD": 0.526,
         "powerScore": 9
       },
       "tags": {
@@ -59762,7 +63240,7 @@
         "memoryGB": 64.0,
         "maxDataDisks": 16,
         "nics": 4,
-        "pricePerHourUSD": 0.0898,
+        "pricePerHourUSD": 1.053,
         "powerScore": 14
       },
       "tags": {
@@ -59798,9 +63276,9 @@
         "vcpus": 16,
         "memoryGB": 128.0,
         "maxDataDisks": 32,
-        "nics": 4,
-        "pricePerHourUSD": 0.18,
-        "powerScore": 18
+        "nics": 8,
+        "pricePerHourUSD": 2.105,
+        "powerScore": 20
       },
       "tags": {
         "gpu": null,
@@ -59836,7 +63314,7 @@
         "memoryGB": 256.0,
         "maxDataDisks": 32,
         "nics": 8,
-        "pricePerHourUSD": 0.359,
+        "pricePerHourUSD": 4.21,
         "powerScore": 25
       },
       "tags": {
@@ -59873,7 +63351,7 @@
         "memoryGB": 384.0,
         "maxDataDisks": 32,
         "nics": 8,
-        "pricePerHourUSD": 0.539,
+        "pricePerHourUSD": 6.315,
         "powerScore": 29
       },
       "tags": {
@@ -59910,7 +63388,7 @@
         "memoryGB": 512.0,
         "maxDataDisks": 32,
         "nics": 8,
-        "pricePerHourUSD": 0.719,
+        "pricePerHourUSD": 8.42,
         "powerScore": 32
       },
       "tags": {
@@ -60797,9 +64275,9 @@
         "vcpus": 16,
         "memoryGB": 64.0,
         "maxDataDisks": 32,
-        "nics": 4,
+        "nics": 8,
         "pricePerHourUSD": 1.373,
-        "powerScore": 17
+        "powerScore": 19
       },
       "tags": {
         "gpu": null,

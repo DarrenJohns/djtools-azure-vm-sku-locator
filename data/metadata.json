@@ -47,75 +47,75 @@
     "qatarcentral",
     "israelcentral"
   ],
-  "lastUpdated": "2026-11-01T06:03:25Z",
-  "lastUpdatedDisplay": "November 2026",
-  "physicalRegionCount": 63,
+  "lastUpdated": "2026-12-01T15:55:21Z",
+  "lastUpdatedDisplay": "December 2026",
+  "physicalRegionCount": 65,
   "failedRegions": [],
   "sourceHealth": {
-    "checkedAt": "2026-11-01T06:03:25Z",
+    "checkedAt": "2026-12-01T15:55:21Z",
     "sources": [
       {
-        "checkedAt": "2026-11-01T06:03:25Z",
+        "lastSuccessfulUpdate": "2026-12-01T15:55:21Z",
+        "label": "Azure region list",
         "id": "regions",
+        "summary": "65 physical regions returned",
         "failures": [],
-        "summary": "63 physical regions returned",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01T06:03:25Z",
-        "label": "Azure region list"
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
       },
       {
-        "checkedAt": "2026-11-01T06:03:25Z",
+        "lastSuccessfulUpdate": "2026-12-01T15:55:21Z",
+        "label": "VM SKU data",
         "id": "vmSkus",
-        "failures": [],
         "summary": "45 of 45 regions refreshed",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01T06:03:25Z",
-        "label": "VM SKU data"
+        "failures": [],
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
       },
       {
-        "checkedAt": "2026-11-01T06:03:25Z",
+        "lastSuccessfulUpdate": "2026-12-01T15:55:21Z",
+        "label": "Disk SKU data",
         "id": "disks",
-        "failures": [],
         "summary": "45 of 45 regions refreshed",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01T06:03:25Z",
-        "label": "Disk SKU data"
+        "failures": [],
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
       },
       {
-        "checkedAt": "2026-11-01T06:03:25Z",
+        "lastSuccessfulUpdate": "2026-12-01T15:55:21Z",
+        "label": "Pricing data",
         "id": "pricing",
-        "failures": [],
         "summary": "45 of 45 regions refreshed (USD)",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01T06:03:25Z",
-        "label": "Pricing data"
-      },
-      {
-        "checkedAt": "2026-11-01T06:03:25Z",
-        "id": "retirements",
-        "failures": null,
-        "summary": "35 family records refreshed",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01",
-        "label": "Retirement alerts"
-      },
-      {
-        "checkedAt": "2026-11-01T06:03:25Z",
-        "id": "history",
         "failures": [],
-        "summary": "45 of 45 region snapshots archived",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01T06:03:25Z",
-        "label": "History snapshots"
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
       },
       {
-        "checkedAt": "2026-11-01T06:03:25Z",
-        "id": "cards",
+        "lastSuccessfulUpdate": "2026-12-01",
+        "label": "Retirement alerts",
+        "id": "retirements",
+        "summary": "35 family records refreshed",
         "failures": null,
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
+      },
+      {
+        "lastSuccessfulUpdate": "2026-12-01T15:55:21Z",
+        "label": "History snapshots",
+        "id": "history",
+        "summary": "45 of 45 region snapshots archived",
+        "failures": [],
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
+      },
+      {
+        "lastSuccessfulUpdate": "2026-12-01T15:55:21Z",
+        "label": "Top Trumps cards",
+        "id": "cards",
         "summary": "Card deck generated",
-        "status": "success",
-        "lastSuccessfulUpdate": "2026-11-01T06:03:25Z",
-        "label": "Top Trumps cards"
+        "failures": null,
+        "checkedAt": "2026-12-01T15:55:21Z",
+        "status": "success"
       }
     ],
     "complete": true

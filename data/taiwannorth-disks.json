@@ -1,7 +1,7 @@
 {
   "region": "taiwannorth",
   "regionDisplayName": "Taiwan North",
-  "lastUpdated": "2026-11-01T05:48:52Z",
+  "lastUpdated": "2026-12-01T15:39:15Z",
   "diskCount": 69,
   "disks": [
     {
@@ -17,7 +17,9 @@
       "maxShares": 15,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -33,7 +35,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -49,7 +55,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -65,7 +75,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -81,7 +95,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -97,7 +115,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -113,7 +135,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -129,7 +155,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -145,7 +175,11 @@
       "maxShares": 3,
       "burstIOPS": 3500,
       "burstThroughputMBps": 170.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -161,7 +195,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -177,7 +215,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -193,7 +235,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -209,7 +255,11 @@
       "maxShares": 10,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -225,7 +275,11 @@
       "maxShares": 10,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -241,7 +295,11 @@
       "maxShares": 10,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -481,7 +539,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -497,7 +559,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -513,7 +579,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -529,7 +599,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -545,7 +619,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -561,7 +639,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -577,7 +659,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -593,7 +679,11 @@
       "maxShares": 3,
       "burstIOPS": 600,
       "burstThroughputMBps": 150.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -609,7 +699,11 @@
       "maxShares": 5,
       "burstIOPS": 1000,
       "burstThroughputMBps": 250.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -625,7 +719,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -641,7 +739,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -657,7 +759,11 @@
       "maxShares": 10,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -673,7 +779,11 @@
       "maxShares": 10,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -689,7 +799,11 @@
       "maxShares": 10,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -929,7 +1043,11 @@
       "maxShares": 1,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -945,7 +1063,11 @@
       "maxShares": 1,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -961,7 +1083,11 @@
       "maxShares": 1,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -977,7 +1103,11 @@
       "maxShares": 1,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -993,7 +1123,11 @@
       "maxShares": 2,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1009,7 +1143,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1025,7 +1163,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1041,7 +1183,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1057,7 +1203,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1073,7 +1223,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1089,7 +1243,11 @@
       "maxShares": 5,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "1",
+        "2",
+        "3"
+      ],
       "restrictions": []
     },
     {
@@ -1105,7 +1263,9 @@
       "maxShares": 15,
       "burstIOPS": 0,
       "burstThroughputMBps": 0.0,
-      "zones": [],
+      "zones": [
+        "3"
+      ],
       "restrictions": []
     }
   ]
